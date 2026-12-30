@@ -9,12 +9,12 @@
 - 🔭 I'm currently working on **AI-Powered Resume Analyzer**
 - 🌱 I'm currently learning **FastAPI, LangChain and AI Agents**
 - 💬 Ask me about **React, Python and FastAPI**
-- 📫 How to reach me **sailaja.algonex06@gmail.com**
+- 📫 How to reach me **[sailaja.algonex06@gmail.com](mailto:sailaja.algonex06@gmail.com)**
 - ⚡ Fun fact **I love building AI projects and learning new technologies**
 
 ### Connect with me:
 
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+<a href="https://www.linkedin.com/in/sailaja-asadi-4a0a4b357"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:sailaja.algonex06@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 
 ### Languages and Tools:
 

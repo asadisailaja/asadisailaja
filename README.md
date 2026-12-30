@@ -1,28 +1,47 @@
-<h1 align="center">Hi 👋, I'm Sailaja Asadi</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<img src="./assets/hero.svg" alt="Sailaja Asadi, Python and AI Developer" width="100%">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=asadisailaja&label=Profile%20views&color=0e75b6&style=flat" alt="asadisailaja" /> </p>
+<p align="center"><img src="https://github.com/asadisailaja.png" width="160" alt="Sailaja Asadi"></p>
 
-- 🔭 I’m currently working on **AI-Powered Resume Analyzer**
-
-- 🌱 I’m currently learning **FastAPI, LangChain and AI Agents**
-
-- 💬 Ask me about **React, Python and FastAPI**
-
-- 📫 How to reach me **sailaja.algonex06@gmail.com**
-
-- ⚡ Fun fact **I love building AI projects and learning new technologies**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sailaja-asadi-4a0a4b357" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sailaja-asadi-4a0a4b357" height="30" width="40" /></a>
+<p align="center">
+<a href="mailto:sailaja.algonex06@gmail.com">Email me</a> · <a href="https://github.com/asadisailaja">GitHub</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<img src="./assets/about.svg" alt="About me" width="100%">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=asadisailaja&show_icons=true&locale=en&layout=compact" alt="asadisailaja" /></p>
+I'm Sailaja, a Python & AI Developer in Bengaluru, currently an SDE-1 Intern at Algonex IT Solutions and studying B.Tech CSE (AI).
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=asadisailaja&show_icons=true&locale=en" alt="asadisailaja" /></p>
+<img src="./assets/stack.svg" alt="Tech stack" width="100%">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=asadisailaja&" alt="asadisailaja" /></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-0b2455?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/FastAPI-0b2455?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/React-0b2455?style=for-the-badge&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/JavaScript-0b2455?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-0b2455?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind_CSS-0b2455?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind_CSS">
+<img src="https://img.shields.io/badge/Node.js-0b2455?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/MongoDB-0b2455?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/MySQL-0b2455?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/PostgreSQL-0b2455?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Git-0b2455?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
+
+## Things I've built
+
+<img src="./assets/project-events.svg" alt="Event Management Platform" width="100%">
+
+<img src="./assets/project-resume.svg" alt="AI-Powered Resume Analyzer, currently building" width="100%">
+
+**Practice:** [python-dsa](https://github.com/asadisailaja/python-dsa) · [python-series](https://github.com/asadisailaja/python-series)
+
+## GitHub stats
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=asadisailaja&background=02040A&ring=3B9DFF&fire=3B9DFF&currStreakLabel=3B9DFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9FB3D1&hide_border=true" width="100%" alt="GitHub streak stats">
+</p>
+
+<img src="./assets/connect.svg" alt="Let's connect" width="100%">
+
+<p align="center">
+<a href="mailto:sailaja.algonex06@gmail.com">Email me</a> · <a href="https://github.com/asadisailaja">GitHub</a>
+</p>

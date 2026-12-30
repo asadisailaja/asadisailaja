@@ -1,3 +1,5 @@
+<img src="./hero.svg" alt="Sailaja Asadi" width="100%">
+
 # Hi 👋, I'm Sailaja Asadi
 
 ### A passionate frontend developer from India
@@ -19,8 +21,6 @@
 <img src="https://skillicons.dev/icons?i=html,css,js,react,python,mysql,nodejs,git,github,ts" alt="Skills">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=asadisailaja" alt="GitHub Streak">
-
-<img src="./hero.svg" alt="Sailaja Asadi" width="100%">
 
 <img src="./about.svg" alt="About Sailaja" width="100%">
 
